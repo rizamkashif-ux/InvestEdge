@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InvestEdge | Capital Meet Opportunity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ WEBSITE ============ -->
+<div id="site">
+<header class="nav" id="nav">
+  <a href="#home" class="logo"><span class="logo-mark"><i class="fa-solid fa-chart-line"></i></span>InvestEdge</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="#home" class="active">Home</a>
+    <a href="#services">Services</a>
+    <a href="#how">How It Works</a>
+    <a href="#" data-open-dashboard>Investor Dashboard</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+    <div class="nav-cta">
+      <button class="btn btn-ghost" data-toast="Login is a prototype feature. Use View Investor Dashboard to explore the demo.">Login</button>
+      <a href="#contact" class="btn btn-primary">Get Started</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="kicker">Capital Meet Opportunity</p>
+    <h1>Turn Your Investment Into a Growing Online Business.</h1>
+    <p class="lead">InvestEdge helps you build, launch, and manage your online business through product sourcing, professional e-commerce development, digital marketing, and transparent business performance tracking.</p>
+    <p class="lead">Whether you are a beginner, working professional, or investor, we bring the essential tools and services together in one place.</p>
+    <div class="btn-row">
+      <a href="#services" class="btn btn-primary">Explore Our Services</a>
+      <button class="btn btn-outline" data-open-dashboard>View Investor Dashboard</button>
+    </div>
+    <p class="note">Business performance depends on market conditions, costs, and sales. No returns are guaranteed.</p>
+  </div>
+  <div class="hero-card card">
+    <div class="between"><strong>Business snapshot</strong><span class="tag">Illustrative demo figures</span></div>
+    <div class="mini-grid">
+      <div><small>Total Investment</small><b>Rs. 500,000</b></div>
+      <div><small>Total Sales</small><b>Rs. 120,000</b></div>
+      <div><small>Total Expenses</small><b>Rs. 45,000</b></div>
+      <div><small>Estimated Net Profit</small><b>Rs. 25,000</b></div>
+    </div>
+    <div class="chart-box sm"><canvas id="heroChart"></canvas></div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="section-head">
+    <h2>Everything You Need to Build Your Online Business</h2>
+    <p>From the first product idea to daily business management, InvestEdge provides the essential services needed to operate an online business.</p>
+  </div>
+  <div class="grid-4">
+    <article class="card service"><i class="fa-solid fa-box-open"></i><h3>Product Sourcing</h3><p>We help identify products, explore suppliers, compare sourcing options, and find suitable products for your online business.</p><ul><li>Product research</li><li>Supplier assistance</li><li>Product cost comparison</li><li>Inventory planning</li></ul></article>
+    <article class="card service"><i class="fa-solid fa-laptop-code"></i><h3>E-Commerce Website Development</h3><p>We help establish a professional online store designed to showcase products and support customer purchases.</p><ul><li>Online store setup</li><li>Product listing</li><li>Website design</li><li>Store management support</li></ul></article>
+    <article class="card service"><i class="fa-solid fa-bullhorn"></i><h3>Digital Marketing &amp; Management</h3><p>We support business growth through digital marketing, social media management, promotional campaigns, and operational assistance.</p><ul><li>Social media marketing</li><li>Advertising campaign management</li><li>Order management support</li><li>Business performance monitoring</li></ul></article>
+    <article class="card service"><i class="fa-solid fa-wallet"></i><h3>Investor Dashboard</h3><p>Investors can monitor their business performance through a central dashboard with financial and operational information.</p><ul><li>Investment tracking</li><li>Sales monitoring</li><li>Expense tracking</li><li>Inventory overview</li><li>Estimated profit and loss reports</li></ul></article>
+  </div>
+</section>
+
+<section id="how" class="section alt">
+  <div class="section-head">
+    <h2>Start Your Online Business in Five Simple Steps</h2>
+  </div>
+  <ol class="steps">
+    <li><span>1</span><h3>Connect With InvestEdge</h3><p>The customer contacts the team and explains their business idea, investment capacity, and objectives.</p></li>
+    <li><span>2</span><h3>Business Planning</h3><p>The team discusses suitable products, estimated costs, business requirements, and a proposed plan.</p></li>
+    <li><span>3</span><h3>Product Sourcing</h3><p>Suitable products and suppliers are researched and evaluated.</p></li>
+    <li><span>4</span><h3>Store Development &amp; Management</h3><p>The online store is developed, products are listed, and marketing and operational support begins.</p></li>
+    <li><span>5</span><h3>Monitor Your Performance</h3><p>The investor can review sales, expenses, inventory, and estimated business performance through the dashboard.</p></li>
+  </ol>
+</section>
+
+<section id="about" class="section">
+  <div class="section-head">
+    <h2>About InvestEdge</h2>
+    <p>InvestEdge is designed to simplify the process of starting and managing an online business. Our platform brings together product sourcing, e-commerce development, digital marketing, and financial monitoring to help investors and entrepreneurs manage their business activities more efficiently.</p>
+  </div>
+  <div class="card mission"><h3>Our Mission</h3><p>To make online business opportunities more accessible by connecting capital, business expertise, and digital commerce solutions.</p></div>
+  <h3 class="center-h">Why Choose InvestEdge?</h3>
+  <div class="grid-4">
+    <div class="card why"><i class="fa-solid fa-layer-group"></i><h4>All-in-One Solution</h4><p>Sourcing, store, marketing and tracking in one place.</p></div>
+    <div class="card why"><i class="fa-solid fa-eye"></i><h4>Transparent Business Monitoring</h4><p>Clear views of sales, spending and estimated profit.</p></div>
+    <div class="card why"><i class="fa-solid fa-headset"></i><h4>Professional Business Support</h4><p>Guidance from planning through daily operations.</p></div>
+    <div class="card why"><i class="fa-solid fa-list-check"></i><h4>Simplified Business Management</h4><p>Fewer service providers to coordinate.</p></div>
+  </div>
+  <p class="team">Project team: Rizam Kashif, Hiba Amin, Aimen Sajid, Tabeer Aslam</p>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="section-head">
+    <h2>Let's Build Your Business Together</h2>
+    <p>Have a business idea or want to explore an online business opportunity? Get in touch with the InvestEdge team.</p>
+  </div>
+  <div class="contact-wrap">
+    <form id="contactForm" class="card form" novalidate>
+      <div class="form-grid">
+        <label>Full Name *<input id="cName" type="text" autocomplete="name"><em class="err"></em></label>
+        <label>Email Address *<input id="cEmail" type="email" autocomplete="email"><em class="err"></em></label>
+        <label>Phone Number<input id="cPhone" type="tel" autocomplete="tel"></label>
+        <label>Interested Service *<select id="cService"><option value="">Select a service</option><option>Product Sourcing</option><option>E-Commerce Website Development</option><option>Digital Marketing</option><option>Complete Business Management</option><option>Investor Dashboard</option><option>Other</option></select><em class="err"></em></label>
+        <label class="full">Estimated Investment Budget<select id="cBudget"><option value="">Select a range</option><option>Below Rs. 50,000</option><option>Rs. 50,000 – Rs. 100,000</option><option>Rs. 100,000 – Rs. 250,000</option><option>Rs. 250,000 – Rs. 500,000</option><option>Above Rs. 500,000</option><option>Not Decided Yet</option></select></label>
+        <label class="full">Message *<textarea id="cMsg" rows="4"></textarea><em class="err"></em></label>
+      </div>
+      <button class="btn btn-primary" type="submit">Send Message</button>
+      <p id="formSuccess" class="success" hidden>Thank you! Your message was validated successfully. (Prototype only: nothing was sent to a server.)</p>
+      <p class="note">Frontend prototype: this form does not send data anywhere.</p>
+    </form>
+    <aside class="card info">
+      <h3>Contact details</h3>
+      <p>Email: <span class="ph">[Company email – to be added]</span></p>
+      <p>Phone: <span class="ph">[Phone number – to be added]</span></p>
+      <p>Address: <span class="ph">[Office address – to be added]</span></p>
+      <p>WhatsApp: <span class="ph">[WhatsApp number – to be added]</span></p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="foot-grid">
+    <div><a href="#home" class="logo light"><span class="logo-mark"><i class="fa-solid fa-chart-line"></i></span>InvestEdge</a><p class="tagline">Capital Meet Opportunity</p><p>Connecting investment with digital business opportunities through sourcing, e-commerce development, marketing, and business performance management.</p></div>
+    <div><h4>Quick links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#how">How It Works</a><a href="#" data-open-dashboard>Investor Dashboard</a><a href="#about">About Us</a><a href="#contact">Contact</a></div>
+    <div><h4>Follow us (placeholders)</h4><div class="socials"><a href="#" data-toast="Social account placeholder – to be added." aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" data-toast="Social account placeholder – to be added." aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" data-toast="Social account placeholder – to be added." aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div>
+  </div>
+<p class="credit">
+  <strong>Developed by 
+    <a href="https://rizam-kashif.vercel.app/index.html" target="_blank" rel="noopener noreferrer">
+      Rizam Kashif
+    </a>
+  </strong>
+</p>  <p class="copy">© 2026 InvestEdge. All Rights Reserved.</p>
+</footer>
+</div>
+
+<!-- ============ DASHBOARD ============ -->
+<div id="dashboard" class="dash" hidden>
+  <aside class="sidebar" id="sidebar">
+    <a href="#" class="logo light"><span class="logo-mark"><i class="fa-solid fa-chart-line"></i></span>InvestEdge</a>
+    <nav id="sideNav">
+      <button data-view="overview" class="active"><i class="fa-solid fa-gauge"></i>Overview</button>
+      <button data-view="investment"><i class="fa-solid fa-sack-dollar"></i>My Investment</button>
+      <button data-view="inventory"><i class="fa-solid fa-boxes-stacked"></i>Product Inventory</button>
+      <button data-view="orders"><i class="fa-solid fa-receipt"></i>Orders &amp; Sales</button>
+      <button data-view="marketing"><i class="fa-solid fa-bullhorn"></i>Marketing Performance</button>
+      <button data-view="reports"><i class="fa-solid fa-file-invoice-dollar"></i>Financial Reports</button>
+      <button data-view="support"><i class="fa-solid fa-life-ring"></i>Support</button>
+      <button data-view="settings"><i class="fa-solid fa-gear"></i>Settings</button>
+    </nav>
+    <button class="back" id="backToSite"><i class="fa-solid fa-arrow-left"></i>Back to website</button>
+  </aside>
+  <div class="dash-main">
+    <header class="dash-head">
+      <button class="burger" id="sideToggle" aria-label="Toggle sidebar"><i class="fa-solid fa-bars"></i></button>
+      <div><h2>Welcome Back, Investor</h2><small id="today"></small></div>
+      <input type="search" id="globalSearch" placeholder="Search products or orders…" aria-label="Search">
+      <button class="icon-btn" id="notifBtn" aria-label="Notifications"><i class="fa-regular fa-bell"></i><span class="dot"></span></button>
+      <div class="profile"><span class="avatar"><i class="fa-solid fa-user"></i></span><span>Investor Account</span></div>
+    </header>
+    <p class="demo-banner">All figures on this dashboard are illustrative demo data, not actual or guaranteed results.</p>
+
+    <!-- Overview -->
+    <section class="view" id="view-overview">
+      <h1>Business Overview</h1><p class="sub">Monitor your investment and business performance in one place.</p>
+      <div class="kpis">
+        <div class="card kpi"><small>Total Investment</small><b>Rs. 500,000</b><span>Allocated capital</span></div>
+        <div class="card kpi"><small>Total Sales</small><b>Rs. 120,000</b><span>Revenue, not profit</span></div>
+        <div class="card kpi"><small>Total Expenses</small><b>Rs. 45,000</b><span>Operating costs</span></div>
+        <div class="card kpi"><small>Estimated Net Profit</small><b>Rs. 25,000</b><span>Sales − purchases − expenses (estimate)</span></div>
+      </div>
+      <div class="charts">
+        <div class="card"><h3>Monthly sales (Rs. thousand)</h3><div class="chart-box"><canvas id="salesChart"></canvas></div></div>
+        <div class="card"><h3>Expenses overview</h3><div class="chart-box"><canvas id="expChart"></canvas></div></div>
+        <div class="card"><h3>Business performance</h3><div class="chart-box"><canvas id="perfChart"></canvas></div></div>
+      </div>
+      <div class="two">
+        <div class="card"><h3>Recent orders</h3><div class="table-wrap"><table><thead><tr><th>Order ID</th><th>Product</th><th>Customer</th><th>Date</th><th>Amount</th><th>Status</th></tr></thead><tbody id="recentOrders"></tbody></table></div></div>
+        <div class="card"><h3>Recent activity</h3><ul class="activity" id="activity"></ul></div>
+      </div>
+    </section>
+
+    <!-- Investment -->
+    <section class="view" id="view-investment" hidden>
+      <h1>My Investment</h1><p class="sub">Allocated capital, actual spending, sales and estimated profit are shown separately.</p>
+      <div class="kpis">
+        <div class="card kpi"><small>Capital Allocated</small><b>Rs. 500,000</b></div>
+        <div class="card kpi"><small>Amount Spent</small><b>Rs. 95,000</b><span>Purchases + expenses</span></div>
+        <div class="card kpi"><small>Remaining Budget</small><b>Rs. 405,000</b></div>
+        <div class="card kpi"><small>Estimated Profit</small><b>Rs. 25,000</b><span>Estimate only</span></div>
+      </div>
+      <div class="two">
+        <div class="card"><h3>Investment details</h3>
+          <dl class="details"><dt>Business name</dt><dd>Demo Online Store</dd><dt>Investment date</dt><dd>1 January 2026 (demo)</dd><dt>Category</dt><dd>Consumer electronics &amp; accessories</dd><dt>Sales revenue</dt><dd>Rs. 120,000</dd><dt>Cash balance (demo)</dt><dd>Rs. 525,000 = 500,000 − 95,000 + 120,000</dd><dt>Estimated performance</dt><dd>Rs. 25,000 estimated net profit (5% of capital, not guaranteed)</dd></dl></div>
+        <div class="card"><h3>Budget allocation (actual spend)</h3><div class="chart-box"><canvas id="budgetChart"></canvas></div></div>
+      </div>
+      <div class="card"><h3>Investment breakdown</h3><div class="table-wrap"><table><thead><tr><th>Category</th><th>Spent (Rs.)</th><th>Share of spend</th></tr></thead><tbody>
+        <tr><td>Product purchasing</td><td>50,000</td><td>52.6%</td></tr><tr><td>Website development</td><td>12,000</td><td>12.6%</td></tr><tr><td>Marketing</td><td>20,000</td><td>21.1%</td></tr><tr><td>Packaging and operations</td><td>8,000</td><td>8.4%</td></tr><tr><td>Other expenses</td><td>5,000</td><td>5.3%</td></tr></tbody></table></div></div>
+    </section>
+
+    <!-- Inventory -->
+    <section class="view" id="view-inventory" hidden>
+      <div class="between wrap"><div><h1>Product Inventory</h1><p class="sub">Track stock, suppliers and pricing (sample data).</p></div><button class="btn btn-primary" id="addProductBtn"><i class="fa-solid fa-plus"></i> Add Product</button></div>
+      <div class="filters">
+        <input type="search" id="invSearch" placeholder="Search product or supplier…" aria-label="Search inventory">
+        <select id="invCategory" aria-label="Category"><option value="">All categories</option></select>
+        <select id="invStock" aria-label="Stock status"><option value="">All stock statuses</option><option>In Stock</option><option>Low Stock</option><option>Out of Stock</option></select>
+      </div>
+      <div class="card"><div class="table-wrap"><table><thead><tr><th></th><th>Product</th><th>Supplier</th><th>Purchase cost</th><th>Selling price</th><th>Qty</th><th>Status</th></tr></thead><tbody id="invBody"></tbody></table></div></div>
+    </section>
+
+    <!-- Orders -->
+    <section class="view" id="view-orders" hidden>
+      <h1>Orders &amp; Sales</h1><p class="sub">Manage orders (illustrative data).</p>
+      <div class="kpis" id="orderKpis"></div>
+      <div class="filters">
+        <input type="search" id="ordSearch" placeholder="Search order, product or customer…" aria-label="Search orders">
+        <select id="ordStatus" aria-label="Order status"><option value="">All statuses</option><option>Completed</option><option>Pending</option><option>Cancelled</option></select>
+        <span class="tag" id="ordDate"></span>
+      </div>
+      <div class="card"><div class="table-wrap"><table><thead><tr><th>Order ID</th><th>Product</th><th>Customer</th><th>Date</th><th>Amount</th><th>Payment</th><th>Status</th></tr></thead><tbody id="ordBody"></tbody></table></div></div>
+    </section>
+
+    <!-- Marketing -->
+    <section class="view" id="view-marketing" hidden>
+      <h1>Marketing Performance</h1><p class="sub">Demo campaign data.</p>
+      <div class="kpis">
+        <div class="card kpi"><small>Advertising Spend</small><b>Rs. 20,000</b></div>
+        <div class="card kpi"><small>Impressions</small><b>245,000</b></div>
+        <div class="card kpi"><small>Clicks</small><b>6,860</b></div>
+        <div class="card kpi"><small>Orders · Conversion</small><b>192 · 2.8%</b><span>Orders ÷ clicks</span></div>
+      </div>
+      <div class="grid-3" id="campaigns"></div>
+      <div class="card"><h3>Clicks by campaign</h3><div class="chart-box"><canvas id="mktChart"></canvas></div></div>
+    </section>
+
+    <!-- Reports -->
+    <section class="view" id="view-reports" hidden>
+      <div class="between wrap"><div><h1>Financial Reports</h1><p class="sub">Estimates based on demo figures.</p></div>
+        <div class="btn-row"><select id="reportMonth" aria-label="Report month"></select><button class="btn btn-outline" id="csvBtn"><i class="fa-solid fa-download"></i> Download CSV</button><button class="btn btn-primary" id="printBtn"><i class="fa-solid fa-print"></i> Print Report</button></div></div>
+      <div class="kpis" id="reportKpis"></div>
+      <div class="card"><h3>Revenue vs expenses</h3><div class="chart-box"><canvas id="revChart"></canvas></div></div>
+      <div class="card" id="printArea"><h3>Monthly financial summary</h3><div class="table-wrap"><table><thead><tr><th>Month</th><th>Revenue</th><th>Product purchases</th><th>Operating expenses</th><th>Est. net profit</th></tr></thead><tbody id="reportBody"></tbody></table></div><p class="note">Estimated net profit = revenue − product purchases − operating expenses. Demo figures; marketing is included in operating expenses.</p></div>
+    </section>
+
+    <!-- Support -->
+    <section class="view" id="view-support" hidden>
+      <h1>Support</h1><p class="sub">Help for using the dashboard.</p>
+      <div class="two">
+        <div class="card"><h3>Common questions</h3><details><summary>Is the profit guaranteed?</summary><p>No. All values are estimates and depend on market conditions, costs and sales.</p></details><details><summary>Is this connected to real accounts?</summary><p>No. This prototype uses sample data only.</p></details><details><summary>How do I add a product?</summary><p>Open Product Inventory and choose Add Product.</p></details></div>
+        <div class="card"><h3>Need help?</h3><p>Open the InvestEdge Assistant or contact the team.</p><div class="btn-row"><button class="btn btn-primary" id="supportChat">Open Assistant</button><button class="btn btn-outline" data-goto-contact>Contact Our Team</button></div></div>
+      </div>
+    </section>
+
+    <!-- Settings -->
+    <section class="view" id="view-settings" hidden>
+      <h1>Settings</h1><p class="sub">Prototype preferences (not saved).</p>
+      <div class="card settings">
+        <label>Display name<input type="text" value="Investor Account"></label>
+        <label class="check"><input type="checkbox" checked> Email me monthly reports</label>
+        <label class="check"><input type="checkbox"> Alert me when stock is low</label>
+        <button class="btn btn-primary" id="saveSettings">Save Settings</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- Add product modal -->
+<div class="modal" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+  <form class="card modal-box" id="productForm">
+    <div class="between"><h3 id="pmTitle">Add Product</h3><button type="button" class="icon-btn" id="closeModal" aria-label="Close">&times;</button></div>
+    <label>Product name *<input id="pName" required></label>
+    <label>Category *<input id="pCat" required list="catList"><datalist id="catList"></datalist></label>
+    <label>Supplier *<input id="pSup" required></label>
+    <div class="form-grid"><label>Purchase cost (Rs.) *<input id="pCost" type="number" min="0" required></label><label>Selling price (Rs.) *<input id="pPrice" type="number" min="0" required></label></div>
+    <label>Quantity *<input id="pQty" type="number" min="0" required></label>
+    <button class="btn btn-primary" type="submit">Add to inventory</button>
+  </form>
+</div>
+
+<!-- Chatbot -->
+<button class="chat-fab" id="chatFab" aria-label="Open InvestEdge Assistant"><i class="fa-solid fa-comment-dots"></i></button>
+<section class="chat" id="chat" hidden aria-label="InvestEdge Assistant">
+  <header><div><strong>InvestEdge Assistant</strong><small>How can we help you today?</small></div><button id="chatClose" aria-label="Close chat">&times;</button></header>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <button class="btn btn-primary contact-team" id="contactTeam">Contact Our Team</button>
+  <form id="chatForm"><input id="chatInput" placeholder="Type your message…" aria-label="Message" autocomplete="off"><button class="btn btn-primary" type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></form>
+  <small class="chat-note">Prototype chatbot with predefined responses. Not a live AI service.</small>
+</section>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
